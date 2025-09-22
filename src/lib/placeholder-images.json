@@ -1,0 +1,64 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-lifestyle",
+      "description": "Bright Indian kitchen sink scene, young family using handwash, morning light, candid smiles, photorealistic.",
+      "imageUrl": "https://picsum.photos/seed/101/1920/1080",
+      "imageHint": "family kitchen"
+    },
+    {
+      "id": "product-handwash",
+      "description": "High-resolution studio photograph of a 500ml clear pump bottle labeled ‘Avershine Handwash’ on white reflective surface, soft shadows, crisp label, photorealistic.",
+      "imageUrl": "https://picsum.photos/seed/102/600/600",
+      "imageHint": "product bottle"
+    },
+    {
+      "id": "product-toilet-cleaner",
+      "description": "High-resolution studio photograph of a 500ml Avershine Toilet Cleaner bottle on a clean, modern bathroom background, photorealistic.",
+      "imageUrl": "https://picsum.photos/seed/103/600/600",
+      "imageHint": "product bottle"
+    },
+    {
+      "id": "product-surface-cleaner",
+      "description": "High-resolution studio photograph of a 500ml Avershine Surface Cleaner spray bottle on a kitchen counter, photorealistic.",
+      "imageUrl": "https://picsum.photos/seed/104/600/600",
+      "imageHint": "product spray"
+    },
+    {
+      "id": "product-refill",
+      "description": "Minimal still life with Avershine handwash refill pouch and a green leaf, on a white background, suggesting eco-friendly packaging.",
+      "imageUrl": "https://picsum.photos/seed/105/600/600",
+      "imageHint": "eco packaging"
+    },
+    {
+      "id": "toilet-cleaner-action",
+      "description": "Close-up of blue cleaner gel being applied under a toilet rim with foam, high detail, photorealistic.",
+      "imageUrl": "https://picsum.photos/seed/106/800/600",
+      "imageHint": "cleaning action"
+    },
+    {
+      "id": "blog-post-1",
+      "description": "A person wiping a kitchen counter with a cloth, creating a sparkling clean surface.",
+      "imageUrl": "https://picsum.photos/seed/107/600/400",
+      "imageHint": "cleaning surface"
+    },
+    {
+      "id": "blog-post-2",
+      "description": "A collection of eco-friendly cleaning products on a wooden table.",
+      "imageUrl": "https://picsum.photos/seed/108/600/400",
+      "imageHint": "eco products"
+    },
+    {
+      "id": "blog-post-3",
+      "description": "Hands washing under a tap with soap foam.",
+      "imageUrl": "https://picsum.photos/seed/109/600/400",
+      "imageHint": "hand washing"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A modern, bright laboratory with scientific equipment, suggesting product research and development.",
+      "imageUrl": "https://picsum.photos/seed/110/1200/800",
+      "imageHint": "science laboratory"
+    }
+  ]
+}
